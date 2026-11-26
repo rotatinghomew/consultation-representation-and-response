@@ -1,0 +1,32 @@
+[
+  {
+    "id": "old-a",
+    "version": "v1",
+    "section": "8",
+    "text": "培训中记录教龄和任教学科。"
+  },
+  {
+    "id": "old-b",
+    "version": "v1",
+    "section": "9",
+    "text": "分学期复核教材使用情况。"
+  },
+  {
+    "id": "new-a1",
+    "version": "v2",
+    "section": "10",
+    "text": "培训记录限任教学科。"
+  },
+  {
+    "id": "new-a2",
+    "version": "v2",
+    "section": "11",
+    "text": "教师信息须分校保管。"
+  },
+  {
+    "id": "new-b",
+    "version": "v2",
+    "section": "12",
+    "text": "在使用学期结束时复核教材使用。"
+  }
+]

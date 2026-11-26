@@ -1,0 +1,54 @@
+[
+  {
+    "id": "file-1",
+    "sender": "group-g",
+    "represented": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "paragraph": "old-a",
+    "claim": "字段最少范围",
+    "public_quote": false,
+    "text": "建议删去教龄项",
+    "filing": "group-letter-1"
+  },
+  {
+    "id": "file-2",
+    "sender": "group-g",
+    "represented": [
+      "s1",
+      "s2",
+      "s3"
+    ],
+    "paragraph": "old-a",
+    "claim": "权限与流转",
+    "public_quote": false,
+    "text": "建议分校保存",
+    "filing": "group-letter-1"
+  },
+  {
+    "id": "file-3",
+    "sender": "s1",
+    "represented": [
+      "s1"
+    ],
+    "paragraph": "old-a",
+    "claim": "权限与流转",
+    "public_quote": true,
+    "text": "曾采用分校的隔离目录",
+    "filing": "file-3"
+  },
+  {
+    "id": "file-4",
+    "sender": "s2",
+    "represented": [
+      "s2"
+    ],
+    "paragraph": "old-b",
+    "claim": "复核时间",
+    "public_quote": false,
+    "text": "建议学期结束后统一复核",
+    "filing": "file-4"
+  }
+]

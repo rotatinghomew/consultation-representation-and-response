@@ -1,0 +1,23 @@
+[
+  {
+    "id": "map-1",
+    "earlier": "old-a",
+    "later": "new-a1",
+    "issue": "字段最少范围",
+    "desk": "培训处"
+  },
+  {
+    "id": "map-2",
+    "earlier": "old-a",
+    "later": "new-a2",
+    "issue": "权限与流转",
+    "desk": "档案处"
+  },
+  {
+    "id": "map-3",
+    "earlier": "old-b",
+    "later": "new-b",
+    "issue": "复核时间",
+    "desk": "使用监测组"
+  }
+]

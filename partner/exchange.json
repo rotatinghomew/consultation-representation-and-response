@@ -1,0 +1,16 @@
+{
+  "route": "/public-notices",
+  "actions": {
+    "publish": [
+      "notice",
+      "approved_version",
+      "public_text"
+    ],
+    "replace": [
+      "notice",
+      "approved_version",
+      "public_text",
+      "replaces_operation_id"
+    ]
+  }
+}

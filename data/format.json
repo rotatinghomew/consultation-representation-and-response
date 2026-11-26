@@ -1,0 +1,64 @@
+{
+  "documents": {
+    "paragraphs": [
+      "id",
+      "version",
+      "section",
+      "text"
+    ],
+    "mapping": [
+      "id",
+      "earlier",
+      "later",
+      "issue",
+      "desk"
+    ],
+    "submissions": [
+      "id",
+      "sender",
+      "represented",
+      "paragraph",
+      "claim",
+      "public_quote",
+      "text",
+      "filing"
+    ],
+    "representation": [
+      "id",
+      "group",
+      "school",
+      "scope",
+      "decision",
+      "named"
+    ],
+    "evidence": [
+      "id",
+      "owner",
+      "submission",
+      "text"
+    ]
+  },
+  "references": [
+    [
+      "mapping",
+      "earlier",
+      "paragraphs"
+    ],
+    [
+      "mapping",
+      "later",
+      "paragraphs"
+    ],
+    [
+      "submissions",
+      "paragraph",
+      "paragraphs"
+    ],
+    [
+      "evidence",
+      "submission",
+      "submissions"
+    ]
+  ],
+  "scoped_ids": {}
+}

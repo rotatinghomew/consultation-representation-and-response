@@ -1,0 +1,43 @@
+[
+  {
+    "id": "cons-1",
+    "group": "group-g",
+    "school": "s1",
+    "scope": [
+      "字段最少范围",
+      "权限与流转"
+    ],
+    "decision": "confirm",
+    "named": true
+  },
+  {
+    "id": "cons-2",
+    "group": "group-g",
+    "school": "s2",
+    "scope": [
+      "字段最少范围"
+    ],
+    "decision": "confirm",
+    "named": false
+  },
+  {
+    "id": "cons-3",
+    "group": "group-g",
+    "school": "s1",
+    "scope": [
+      "权限与流转"
+    ],
+    "decision": "withdraw",
+    "named": false
+  },
+  {
+    "id": "cons-4",
+    "group": "group-g",
+    "school": "s3",
+    "scope": [
+      "字段最少范围"
+    ],
+    "decision": "decline",
+    "named": false
+  }
+]
